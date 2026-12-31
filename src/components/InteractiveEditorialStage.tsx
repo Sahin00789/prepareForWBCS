@@ -80,8 +80,14 @@ export function InteractiveEditorialStage({
   const [zoom, setZoom] = useState(1);
   const [pan, setPan] = useState({ x: 0, y: 0 });
   const [isDragging, setIsDragging] = useState(false);
+  const [mapStyle, setMapStyle] = useState<"classic" | "relief" | "hydro" | "slate">("classic");
+  const [autoFocusZoom, setAutoFocusZoom] = useState(true);
+  const didMountRef = useRef(false);
+
+  const isGeoMap = imageSrc.includes("/geo-");
 
   const viewportRef = useRef<HTMLDivElement>(null);
+  const stageRef = useRef<HTMLDivElement>(null);
   const dragStartRef = useRef<{ x: number; y: number; panX: number; panY: number } | null>(null);
   const onSelectIndexRef = useRef(onSelectIndex);
   onSelectIndexRef.current = onSelectIndex;
@@ -121,10 +127,40 @@ export function InteractiveEditorialStage({
     return () => el.removeEventListener("wheel", onWheel);
   }, []);
 
+  const focusRegion = (xPct: number, yPct: number, targetZoom: number) => {
+    const stage = stageRef.current;
+    if (!stage || targetZoom <= 1) {
+      setZoom(1);
+      setPan({ x: 0, y: 0 });
+      return;
+    }
+    const rect = stage.getBoundingClientRect();
+    const w = rect.width / zoom;
+    const h = rect.height / zoom;
+    setZoom(targetZoom);
+    setPan({
+      x: -((xPct / 100 - 0.5) * w * targetZoom),
+      y: -((yPct / 100 - 0.5) * h * targetZoom),
+    });
+  };
+
+  useEffect(() => {
+    if (!didMountRef.current) {
+      didMountRef.current = true;
+      return;
+    }
+    if (!autoFocusZoom || !active) return;
+    focusRegion(active.x, active.y, 1.9);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [safeIdx, autoFocusZoom]);
+
   const selectHotspot = (idx: number) => {
     setActiveIdx(idx);
     setIsPlaying(false);
     onSelectIndexRef.current?.(idx);
+    if (autoFocusZoom && hotspots[idx]) {
+      focusRegion(hotspots[idx].x, hotspots[idx].y, 1.9);
+    }
   };
 
   const goPrev = () => {
@@ -204,7 +240,100 @@ export function InteractiveEditorialStage({
           )}
         </div>
 
-        <div className="flex items-center gap-1">
+        <div className="flex flex-wrap items-center gap-1">
+          {isGeoMap && (
+            <>
+              {/* Animated Subcontinent / WB Zoom Presets */}
+              <div className="mr-1 flex items-center rounded-md border border-[var(--color-border-soft)] bg-[var(--color-surface-warm)] p-0.5 text-[11px] font-semibold">
+                <button
+                  type="button"
+                  onClick={() => {
+                    setAutoFocusZoom(false);
+                    resetView();
+                  }}
+                  className={`rounded px-1.5 py-0.5 transition ${
+                    zoom <= 1.05
+                      ? "bg-[#164253] text-white"
+                      : "text-[var(--color-ink-muted)] hover:text-[var(--color-ink)]"
+                  }`}
+                >
+                  Full
+                </button>
+                <button
+                  type="button"
+                  onClick={() => {
+                    setAutoFocusZoom(false);
+                    focusRegion(26, 54, 1.85);
+                  }}
+                  className="rounded px-1.5 py-0.5 text-[var(--color-ink-muted)] transition hover:text-[var(--color-ink)]"
+                  title="Smooth zoom to Indian Subcontinent"
+                >
+                  India
+                </button>
+                <button
+                  type="button"
+                  onClick={() => {
+                    setAutoFocusZoom(false);
+                    focusRegion(74, 54, 1.85);
+                  }}
+                  className="rounded px-1.5 py-0.5 text-[var(--color-ink-muted)] transition hover:text-[var(--color-ink)]"
+                  title="Smooth zoom to West Bengal"
+                >
+                  WB
+                </button>
+              </div>
+
+              {/* Cartographic Map Version / Style Switcher */}
+              <div className="mr-1 flex items-center rounded-md border border-[var(--color-border-soft)] bg-[var(--color-surface-warm)] p-0.5 text-[11px] font-semibold">
+                {(
+                  [
+                    { id: "classic", label: "Classic" },
+                    { id: "relief", label: "Relief" },
+                    { id: "hydro", label: "Hydro" },
+                    { id: "slate", label: "Slate" },
+                  ] as const
+                ).map((st) => (
+                  <button
+                    key={st.id}
+                    type="button"
+                    onClick={() => setMapStyle(st.id)}
+                    className={`rounded px-1.5 py-0.5 transition ${
+                      mapStyle === st.id
+                        ? "bg-[var(--color-brand)] text-white"
+                        : "text-[var(--color-ink-muted)] hover:text-[var(--color-ink)]"
+                    }`}
+                    title={`Switch to ${st.label} map version`}
+                  >
+                    {st.label}
+                  </button>
+                ))}
+              </div>
+            </>
+          )}
+
+          {hotspots.length > 0 && (
+            <button
+              type="button"
+              onClick={() => {
+                const next = !autoFocusZoom;
+                setAutoFocusZoom(next);
+                if (next && active) {
+                  focusRegion(active.x, active.y, 1.9);
+                } else {
+                  resetView();
+                }
+              }}
+              className={`rounded-md border px-2 py-1 text-[11.5px] font-semibold transition ${
+                autoFocusZoom
+                  ? "border-[var(--color-brand)] bg-[var(--color-brand-light)] text-[var(--color-brand)]"
+                  : "border-[var(--color-border-soft)] bg-[var(--color-surface)] text-[var(--color-ink-muted)] hover:border-[var(--color-brand)] hover:text-[var(--color-ink)]"
+              }`}
+              title="Automatically zoom & pan to active hotspot"
+            >
+              Auto-Zoom
+            </button>
+          )}
+
           {hotspots.length > 1 && (
             <button
               type="button"
@@ -287,8 +416,9 @@ export function InteractiveEditorialStage({
         }`}
       >
         <div
+          ref={stageRef}
           className={`relative ${
-            isDragging ? "" : "transition-transform duration-200 ease-out"
+            isDragging ? "" : "transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)]"
           }`}
           style={{
             width: "min(100cqw, calc(100cqh * 16 / 9))",
@@ -298,9 +428,18 @@ export function InteractiveEditorialStage({
           }}
         >
           <img
+            key={`${imageSrc}-${mapStyle}`}
             src={imageSrc}
             alt={imageAlt}
-            className="h-full w-full object-contain select-none"
+            className={`animate-sfj-map-reveal h-full w-full object-contain select-none transition-[filter] duration-300 ${
+              mapStyle === "relief"
+                ? "contrast-[1.09] saturate-[1.22] sepia-[0.08]"
+                : mapStyle === "hydro"
+                ? "hue-rotate-[-8deg] saturate-[1.18] contrast-[1.07]"
+                : mapStyle === "slate"
+                ? "invert-[0.92] hue-rotate-180 contrast-[1.06]"
+                : ""
+            }`}
             draggable={false}
           />
 
@@ -320,7 +459,8 @@ export function InteractiveEditorialStage({
                     e.stopPropagation();
                     selectHotspot(idx);
                   }}
-                  className="cursor-pointer"
+                  style={{ animationDelay: `${idx * 90}ms` }}
+                  className="animate-sfj-pin-pop cursor-pointer"
                   role="button"
                   tabIndex={0}
                   aria-label={`Inspect ${spot.label}`}
@@ -338,23 +478,8 @@ export function InteractiveEditorialStage({
                       width={spot.svgRegion.w}
                       height={spot.svgRegion.h}
                       rx={spot.svgRegion.rx ?? 22}
-                      fill={isActive ? "rgba(22, 66, 83, 0.11)" : "transparent"}
+                      fill="transparent"
                       stroke="none"
-                      style={
-                        isActive
-                          ? {
-                              transformBox: "fill-box",
-                              transformOrigin: "center",
-                              transform: "scale(1.018)",
-                              filter: "drop-shadow(0 8px 18px rgba(22, 66, 83, 0.22))",
-                            }
-                          : undefined
-                      }
-                      className={
-                        isActive
-                          ? "transition-all duration-300 ease-out"
-                          : "transition-all duration-200 hover:fill-[rgba(22,66,83,0.06)]"
-                      }
                     />
                   )}
 
@@ -363,48 +488,16 @@ export function InteractiveEditorialStage({
                       cx={spot.svgRegion.cx}
                       cy={spot.svgRegion.cy}
                       r={spot.svgRegion.r}
-                      fill={isActive ? "rgba(22, 66, 83, 0.09)" : "transparent"}
-                      stroke={isActive ? "#164253" : "transparent"}
-                      strokeWidth={isActive ? 4.5 : 2}
-                      style={
-                        isActive
-                          ? {
-                              transformBox: "fill-box",
-                              transformOrigin: "center",
-                              transform: "scale(1.03)",
-                              filter: "drop-shadow(0 6px 14px rgba(22, 66, 83, 0.22))",
-                            }
-                          : undefined
-                      }
-                      className={
-                        isActive
-                          ? "transition-all duration-300 ease-out"
-                          : "transition-all duration-200 hover:fill-[rgba(22,66,83,0.05)] hover:stroke-[rgba(22,66,83,0.3)]"
-                      }
+                      fill="transparent"
+                      stroke="none"
                     />
                   )}
 
                   {spot.svgRegion?.type === "polygon" && (
                     <polygon
                       points={spot.svgRegion.points}
-                      fill={isActive ? "rgba(22, 66, 83, 0.09)" : "transparent"}
-                      stroke={isActive ? "#164253" : "transparent"}
-                      strokeWidth={isActive ? 4.5 : 2}
-                      style={
-                        isActive
-                          ? {
-                              transformBox: "fill-box",
-                              transformOrigin: "center",
-                              transform: "scale(1.015)",
-                              filter: "drop-shadow(0 6px 14px rgba(22, 66, 83, 0.22))",
-                            }
-                          : undefined
-                      }
-                      className={
-                        isActive
-                          ? "transition-all duration-300 ease-out"
-                          : "transition-all duration-200 hover:fill-[rgba(22,66,83,0.05)] hover:stroke-[rgba(22,66,83,0.3)]"
-                      }
+                      fill="transparent"
+                      stroke="none"
                     />
                   )}
 
@@ -492,8 +585,11 @@ export function InteractiveEditorialStage({
             </div>
           )}
 
-          <div key={active.id} className="animate-sfj-fade space-y-1">
-            <div className="flex flex-wrap items-center gap-1.5">
+          <div key={active.id} className="space-y-1">
+            <div
+              className="animate-sfj-card-rise flex flex-wrap items-center gap-1.5"
+              style={{ animationDelay: "0ms" }}
+            >
               <span className="text-[13.5px] font-bold text-[var(--color-ink)]">
                 {active.label}
               </span>
@@ -503,11 +599,17 @@ export function InteractiveEditorialStage({
                 </span>
               )}
             </div>
-            <p className="text-[13px] leading-relaxed text-[var(--color-ink-muted)]">
+            <p
+              className="animate-sfj-card-rise text-[13px] leading-relaxed text-[var(--color-ink-muted)]"
+              style={{ animationDelay: "65ms" }}
+            >
               {active.description}
             </p>
             {active.examTip && (
-              <div className="flex items-start gap-1.5 rounded-lg bg-[var(--tree-topic-0-bg)] px-2.5 py-1.5 text-[12px] font-medium text-[var(--tree-topic-0-text)]">
+              <div
+                className="animate-sfj-card-rise flex items-start gap-1.5 rounded-lg bg-[var(--tree-topic-0-bg)] px-2.5 py-1.5 text-[12px] font-medium text-[var(--tree-topic-0-text)]"
+                style={{ animationDelay: "130ms" }}
+              >
                 <Sparkles className="mt-0.5 h-3.5 w-3.5 shrink-0" />
                 <span>{active.examTip}</span>
               </div>

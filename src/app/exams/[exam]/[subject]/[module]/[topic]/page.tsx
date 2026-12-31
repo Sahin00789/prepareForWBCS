@@ -6,7 +6,7 @@ import { SITE } from "@/lib/site";
 import { GeoAtlasMap } from "@/components/GeoAtlasMap";
 import { InteractiveEditorialStage } from "@/components/InteractiveEditorialStage";
 import { EDITORIAL_VISUALS } from "@/data/editorialVisuals";
-import { GEO_VISUAL_MAP } from "@/data/visualTopics";
+import { GEO_VISUAL_MAP, getVisualKeysForTopic } from "@/data/visualTopics";
 import {
   CityPlanVisualCard,
   TradeAndBrickVisualCard,
@@ -1079,15 +1079,16 @@ export default async function TopicPage({
         },
       ]
     : geoVisual
-    ? [
-        {
-          id: "geo-visual",
-          label: geoVisual.label,
+    ? getVisualKeysForTopic(topic.slug).map((vKey, idx) => {
+        const visual = EDITORIAL_VISUALS[vKey];
+        return {
+          id: `geo-visual-${vKey}`,
+          label: idx === 0 ? geoVisual.label : visual.title,
           sectionIds: topic.sections.map((s) => s.id).concat(["memory-tricks", "quick-revision", "faqs"]),
-          caption: geoVisual.caption,
-          content: <InteractiveEditorialStage {...EDITORIAL_VISUALS[geoVisual.key]} autoPlay />,
-        },
-      ]
+          caption: idx === 0 ? geoVisual.caption : `Interactive Atlas: ${visual.title}`,
+          content: <InteractiveEditorialStage {...visual} autoPlay={idx === 0} />,
+        };
+      })
     : [];
 
   return (

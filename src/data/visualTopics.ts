@@ -81,7 +81,32 @@ export const HISTORY_VISUAL_KEYS: Record<string, VisualKey[]> = {
   "development-of-indian-press-and-education": ["indianPressHistoryActs", "modernEducationCommittees"],
 };
 
+/** Curated multi-version Indian Subcontinent & WB map sets for Geography chapters. */
+const GEO_MULTI_VERSIONS: Record<string, VisualKey[]> = {
+  "india-wb-location-geological-structure": ["geoIndiaWbLocation", "geoSubcontinentPhysicalEconomic", "geoPhysiographyIndiaWb"],
+  "physiography-india-and-west-bengal": ["geoPhysiographyIndiaWb", "geoSubcontinentPhysicalEconomic", "geoDrainageRiversWb", "geoSoilsForestsParks"],
+  "drainage-systems-india-west-bengal": ["geoDrainageRiversWb", "geoSubcontinentPhysicalEconomic", "geoPhysiographyIndiaWb", "geoSoilsForestsParks"],
+  "water-resources-lakes-waterfalls-disputes": ["geoDrainageRiversWb", "geoSubcontinentPhysicalEconomic", "geoUrbanisationPlanning"],
+  "multipurpose-river-projects-india-wb": ["geoDrainageRiversWb", "geoSubcontinentPhysicalEconomic", "geoUrbanisationPlanning"],
+  "soils-vegetation-wildlife-india-wb": ["geoSoilsForestsParks", "geoSubcontinentPhysicalEconomic", "geoPhysiographyIndiaWb", "geoDrainageRiversWb"],
+  "natural-vegetation-national-parks-india-wb": ["geoSoilsForestsParks", "geoSubcontinentPhysicalEconomic", "geoPhysiographyIndiaWb", "geoDrainageRiversWb"],
+  "climate-monsoon-disasters-india-wb": ["geoMonsoonClimate", "geoPhysiographyIndiaWb", "geoDrainageRiversWb"],
+  "environmental-hazards-disasters-india-wb": ["geoMonsoonClimate", "geoSoilsForestsParks", "geoDrainageRiversWb"],
+  "agriculture-irrigation-agro-climatic-india-wb": ["geoAgricultureCropsWb", "geoSubcontinentPhysicalEconomic", "geoDrainageRiversWb"],
+  "land-utilization-green-revolution-food-security-india": ["geoAgricultureCropsWb", "geoSubcontinentPhysicalEconomic", "geoSoilsForestsParks"],
+  "spatial-organisation-agriculture-revolutions-india-wb": ["geoAgricultureCropsWb", "geoSubcontinentPhysicalEconomic", "geoMineralsEnergyIndustries"],
+  "mineral-energy-resources-india-wb": ["geoMineralsEnergyIndustries", "geoSubcontinentPhysicalEconomic", "geoTransportPortsWbDistricts"],
+  "energy-resources-conventional-renewable-india-wb": ["geoMineralsEnergyIndustries", "geoSubcontinentPhysicalEconomic", "geoDrainageRiversWb"],
+  "industries-industrial-regions-india-wb": ["geoMineralsEnergyIndustries", "geoSubcontinentPhysicalEconomic", "geoUrbanisationPlanning"],
+  "settlements-urbanisation-regional-planning-india-wb": ["geoUrbanisationPlanning", "geoSubcontinentPhysicalEconomic", "geoDrainageRiversWb"],
+  "regional-development-planning-india-wb": ["geoUrbanisationPlanning", "geoSubcontinentPhysicalEconomic", "geoMineralsEnergyIndustries"],
+  "transport-ports-trade-india-wb": ["geoTransportPortsWbDistricts", "geoSubcontinentPhysicalEconomic", "geoMineralsEnergyIndustries"],
+  "west-bengal-districts-regional-geography": ["geoTransportPortsWbDistricts", "geoDrainageRiversWb", "geoSoilsForestsParks", "geoPhysiographyIndiaWb"],
+};
+
 export function getVisualKeysForTopic(slug: string): VisualKey[] {
+  const multi = GEO_MULTI_VERSIONS[slug];
+  if (multi) return multi;
   const geo = GEO_VISUAL_MAP[slug];
   if (geo) return [geo.key];
   return HISTORY_VISUAL_KEYS[slug] ?? [];

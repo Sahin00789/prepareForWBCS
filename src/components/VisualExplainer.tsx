@@ -344,7 +344,11 @@ export function VisualExplainer({
               {activeVisual.hotspots.map((spot, index) => {
                 const active = index === activeHotspotIndex;
                 return (
-                  <li key={spot.id}>
+                  <li
+                    key={`${activeKey}-${spot.id}`}
+                    className="animate-sfj-card-rise"
+                    style={{ animationDelay: `${index * 70}ms` }}
+                  >
                     <button
                       type="button"
                       onClick={() => setActiveHotspotIndex(index)}
