@@ -1,0 +1,143 @@
+import { Topic } from "@/types/content";
+
+export const vijayanagaraAndBahmaniTopic: Topic = {
+  slug: "vijayanagara-and-bahmani",
+  title: "Vijayanagara & Bahmani Kingdoms (1336–1565 AD)",
+  shortTitle: "Vijayanagara & Bahmani",
+  subtitle:
+    "Four Vijayanagara Dynasties (Sangama to Aravidu), Krishnadevaraya's Ashtadiggajas, Mahmud Gawan, and the Battle of Talikota (1565).",
+  status: "ready",
+  readTimeMinutes: 12,
+  weightage: "High",
+  chapterRef: "Satish Chandra — Ch. 9",
+  lastUpdated: "2026-12-29",
+  seoTitle: "Vijayanagara & Bahmani Kingdoms Notes & PYQs for WBCS | PrepareForWBCS",
+  seoDescription:
+    "WBCS notes on Vijayanagara Empire (Harihara & Bukka, Krishnadevaraya, Nayankara, Hampi) and Bahmani Sultanate (Hasan Gangu, Mahmud Gawan, Talikota 1565).",
+  seoKeywords: [
+    "Vijayanagara Empire WBCS",
+    "Krishnadevaraya Ashtadiggajas",
+    "Bahmani Kingdom Mahmud Gawan",
+    "Battle of Talikota 1565",
+  ],
+  overview:
+    "During the decline of Muhammad bin Tughlaq's Delhi Sultanate, two great rival kingdoms emerged in South India: the Vijayanagara Empire (1336 AD) on the southern bank of the Tungabhadra River, and the Bahmani Sultanate (1347 AD) in the Deccan. Both fought relentlessly over the fertile Raichur Doab, Marathwada, and the Krishna-Godavari delta. Under Krishnadevaraya (Tuluva dynasty), Vijayanagara reached its military and literary zenith, while Mahmud Gawan modernized Bahmani administration before its fragmentation into five Deccan Sultanates.",
+  quickFacts: [
+    { label: "1336 AD", value: "Harihara I & Bukka I founded Vijayanagara (Sangama)" },
+    { label: "1347 AD", value: "Alauddin Bahman Shah (Hasan Gangu) founded Bahmani" },
+    { label: "1509–1529 AD", value: "Krishnadevaraya ('Andhra Bhoja') — Tuluva Dynasty" },
+    { label: "Book", value: "Amuktamalyada (Telugu) by Krishnadevaraya" },
+    { label: "1565 AD", value: "Battle of Talikota (Rakshasa-Tangadi) — Hampi sacked" },
+  ],
+  timeline: [
+    { period: "1336 AD", title: "Harihara I & Bukka I founded Vijayanagara with sage Vidyaran", detail: "Harihara I & Bukka I founded Vijayanagara with sage Vidyaranya's blessing." },
+    { period: "1347 AD", title: "Hasan Gangu (Alauddin Bahman Shah) established Bahmani Sulta", detail: "Hasan Gangu (Alauddin Bahman Shah) established Bahmani Sultanate at Gulbarga." },
+    { period: "1420–1443 AD", title: "Nicolo Conti (Italian) and Abdur Razzaq (Persian) visited Vi", detail: "Nicolo Conti (Italian) and Abdur Razzaq (Persian) visited Vijayanagara." },
+    { period: "1463–1481 AD", title: "Mahmud Gawan served as Bahmani Wazir", detail: "Mahmud Gawan served as Bahmani Wazir; built famous Madrasa at Bidar." },
+    { period: "1509–1529 AD", title: "Reign of Krishnadevaraya", detail: "Reign of Krishnadevaraya; Ashtadiggajas flourished; Portuguese ally Alfonso de Albuquerque." },
+    { period: "1565 AD", title: "Battle of Talikota: Bijapur, Golconda, Ahmadnagar & Bidar de", detail: "Battle of Talikota: Bijapur, Golconda, Ahmadnagar & Bidar defeated Aliya Rama Raya." },
+  ],
+  sections: [
+    {
+      id: "four-vijayanagara-dynasties",
+      heading: "1. Four Dynasties of Vijayanagara & Foreign Travellers",
+      summary: "Sangama, Saluva, Tuluva, and Aravidu dynasties along with key foreign accounts.",
+      paragraphs: ["Vijayanagara ('City of Victory', modern Hampi) was ruled successively by four dynasties: Sangama (1336–1485), Saluva (1485–1505), Tuluva (1505–1570), and Aravidu (1570–1646). Devaraya II ('Gajabetekara' / Elephant Hunter) of the Sangama dynasty recruited Muslim archers and cavalry to counter the Bahmanis."],
+      bullets: [
+        "Nicolo de Conti (Italy) visited under Devaraya I; Abdur Razzaq (Persia) and Athanasios Nikitin (Russia) visited under Devaraya II.",
+        "Domingo Paes & Duarte Barbosa (Portugal) visited during Krishnadevaraya's reign; Fernao Nuniz visited under Achyuta Deva Raya.",
+        "Coinage: Gold 'Varaha' / 'Pagoda' was the standard currency.",
+      ],
+      highlightBox: { title: "WBCS Exam Tip", content: "Remember the dynasty sequence with 'S-S-T-A': Sangama → Saluva → Tuluva → Aravidu.", tone: "tip" },
+    },
+    {
+      id: "krishnadevaraya-and-polity",
+      heading: "2. Krishnadevaraya, Nayankara System & Temple Architecture",
+      summary: "Ashtadiggajas, Amuktamalyada, Nayankara military fiefs, and Hampi's Vitthala Temple.",
+      paragraphs: ["Krishnadevaraya (1509–1529) of the Tuluva dynasty was the greatest ruler of Vijayanagara. He defeated the Gajapatis of Orissa and the Sultan of Bijapur, recapturing the Raichur Doab. He maintained friendly relations with the Portuguese to secure Arab horses and firearms, granting them Goa's trade access."],
+      bullets: [
+        "Literary Works: Authored 'Amuktamalyada' (Telugu, on statecraft & Andal) and 'Jambavati Kalyanam' (Sanskrit). Known as 'Andhra Bhoja' and 'Abhinava Bhoja'.",
+        "Ashtadiggajas: Eight celebrated Telugu poets at his court, led by Allasani Peddana ('Andhra Kavita Pitamaha', Manucharitam) and Tenali Ramakrishna.",
+        "Nayankara & Ayagar Systems: Amara-nayakas (military chiefs) held territories (Amaram) in return for maintaining troops; Ayagars were 12 hereditary village functionaries.",
+        "Architecture: Vitthala Temple (famous musical pillars & stone chariot) and Hazara Rama Temple at Hampi; tall 'Raya Gopurams' and 'Kalyana Mandapas'.",
+      ],
+      highlightBox: { title: "WBCS Exam Tip", content: "WBCS favourite: Who wrote Amuktamalyada? Krishnadevaraya. Who led the Ashtadiggajas? Allasani Peddana.", tone: "tip" },
+    },
+    {
+      id: "bahmani-and-talikota",
+      heading: "3. Bahmani Sultanate, Mahmud Gawan & Battle of Talikota (1565)",
+      summary: "Gulbarga to Bidar, Mahmud Gawan's reforms, five Deccan Sultanates, and Talikota.",
+      paragraphs: ["Founded in 1347 by Alauddin Bahman Shah (Hasan Gangu) with Gulbarga as capital (later shifted to Bidar by Ahmad Shah Wali), the Bahmani kingdom saw constant friction between native 'Dakhinis' and foreign 'Afaqis' (Iranians/Turks)."],
+      bullets: [
+        "Mahmud Gawan (Prime Minister, 1463–1481): Divided the kingdom into 8 'tarafs' (provinces), paid soldiers in cash, curbed nobles' power, and built the grand Bidar Madrasa. Executed in 1481 due to court intrigue.",
+        "Five Deccan Sultanates: After Gawan's death, Bahmani split into Bijapur (Adil Shahi — Gol Gumbaz), Golconda (Qutb Shahi — Charminar), Ahmadnagar (Nizam Shahi), Bidar (Barid Shahi), and Berar (Imad Shahi).",
+        "Battle of Talikota / Rakshasa-Tangadi (1565): Bijapur, Golconda, Ahmadnagar, and Bidar united (Berar stayed out) to crush Vijayanagara regent Aliya Rama Raya. Hampi was devastated, and Tirumala shifted the Aravidu capital to Penukonda.",
+      ],
+    },
+  ],
+  memoryTricks: [
+    { title: "Trick 1", trick: "Vijayanagara Dynasties: 'SSTA' — Sangama, Saluva, Tuluva, Aravidu." },
+    { title: "Trick 2", trick: "Travellers: 'C-R-P-N' — Conti (Devaraya I), Razzaq (Devaraya II), Paes (Krishnadevaraya), Nuniz (Achyuta Raya)." },
+    { title: "Trick 3", trick: "Talikota (1565): 4 out of 5 Deccan Sultanates fought — BERAR stayed out!" },
+  ],
+  revisionChecklist: [
+    "Harihara & Bukka founded Vijayanagara in 1336 AD; Hasan Gangu founded Bahmani in 1347 AD.",
+    "Krishnadevaraya (Tuluva) wrote Amuktamalyada and patronised the Ashtadiggajas.",
+    "Amara-nayakas formed the military-feudal backbone of Vijayanagara.",
+    "Mahmud Gawan divided Bahmani into 8 tarafs and built the Bidar Madrasa.",
+    "Battle of Talikota (1565) ended Vijayanagara's imperial supremacy.",
+  ],
+  pyqs: [
+    {
+      id: "vb-pyq-1",
+      question: "Who among the following rulers of Vijayanagara authored the Telugu classic 'Amuktamalyada'?",
+      options: ["Devaraya II", "Harihara I", "Krishnadevaraya", "Aliya Rama Raya"],
+      correctIndex: 2,
+      examTag: "WBCS Prelims",
+      year: "2020",
+      sourceNote: "WBCS Previous Year",
+      difficulty: "Moderate",
+      explanation: "Krishnadevaraya of the Tuluva dynasty authored Amuktamalyada in Telugu.",
+    },
+    {
+      id: "vb-pyq-2",
+      question: "The 'Ashtadiggajas' were associated with the court of:",
+      options: ["Shivaji", "Krishnadevaraya", "Akbar", "Pulakesin II"],
+      correctIndex: 1,
+      examTag: "WBCS Prelims",
+      year: "2018",
+      sourceNote: "WBCS Previous Year",
+      difficulty: "Moderate",
+      explanation: "Ashtadiggajas were eight eminent Telugu poets in Krishnadevaraya's court.",
+    },
+    {
+      id: "vb-pyq-3",
+      question: "Which Bahmani Prime Minister built a famous Madrasa at Bidar and divided the empire into eight tarafs?",
+      options: ["Hasan Gangu", "Firuz Shah Bahmani", "Mahmud Gawan", "Malik Ambar"],
+      correctIndex: 2,
+      examTag: "WBCS Mains",
+      year: "2019",
+      sourceNote: "WBCS Previous Year",
+      difficulty: "Moderate",
+      explanation: "Mahmud Gawan (1463–1481) introduced the eight-taraf administrative reform and built the Bidar Madrasa.",
+    },
+    {
+      id: "vb-pyq-4",
+      question: "In which year was the Battle of Talikota (Rakshasa-Tangadi) fought?",
+      options: ["1526 AD", "1556 AD", "1565 AD", "1576 AD"],
+      correctIndex: 2,
+      examTag: "WBCS Prelims",
+      year: "2021",
+      sourceNote: "WBCS Previous Year",
+      difficulty: "Moderate",
+      explanation: "The Battle of Talikota was fought in January 1565 between Vijayanagara and the coalition of four Deccan Sultanates.",
+    },
+  ],
+  faqs: [
+    {
+      question: "What was the main bone of contention between Vijayanagara and Bahmani?",
+      answer:
+        "The fertile Raichur Doab between the Krishna and Tungabhadra rivers, along with the Krishna-Godavari delta and Marathwada Konkan ports.",
+    },
+  ],
+};

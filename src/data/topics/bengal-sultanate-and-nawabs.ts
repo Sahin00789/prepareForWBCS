@@ -1,0 +1,193 @@
+import { Topic } from "@/types/content";
+
+export const bengalSultanateAndNawabsTopic: Topic = {
+  slug: "bengal-sultanate-and-nawabs",
+  title: "Medieval & Nawabi Bengal (Ilyas Shah, Husain Shah, Baro-Bhuyans & Nawabs)",
+  shortTitle: "Medieval & Nawabi Bengal",
+  subtitle:
+    "From Bakhtiyar Khilji (1204) through Independent Ilyas Shahi & Husain Shahi Sultanates, Baro-Bhuyans, and Murshid Quli to Siraj-ud-Daulah (1757).",
+  status: "ready",
+  readTimeMinutes: 14,
+  weightage: "Very High",
+  chapterRef: "WBCS Bengal Special (1204–1757)",
+  lastUpdated: "2026-12-29",
+  seoTitle: "Medieval & Nawabi Bengal Notes & PYQs for WBCS | PrepareForWBCS",
+  seoDescription:
+    "WBCS Medieval Bengal notes covering Bakhtiyar Khilji, Shamsuddin Ilyas Shah, Alauddin Husain Shah, Baro-Bhuyans, Murshid Quli Khan, Alivardi Khan & Plassey 1757.",
+  seoKeywords: [
+    "Medieval Bengal WBCS",
+    "Ilyas Shah Husain Shah",
+    "Baro-Bhuyans Isa Khan",
+    "Murshid Quli Khan Alivardi Khan",
+    "Battle of Plassey 1757",
+  ],
+  overview:
+    "For WBCS Prelims and Mains, Medieval and Nawabi Bengal is one of the highest-yielding regional chapters. After Bakhtiyar Khilji's raid in 1204 AD, Bengal frequently broke away from Delhi, earning the nickname 'Bulghakpur' (City of Rebels). In 1342 AD, Shamsuddin Ilyas Shah united Lakhnauti, Satgaon, and Sonargaon into a single kingdom of 'Bangalah'. The Husain Shahi dynasty (1493–1538) ushered in Bengal's cultural golden age with Sri Chaitanya and Bengali translations of Sanskrit epics. Later, the Baro-Bhuyans led by Isa Khan resisted Akbar's Mughals, and in the 18th century Murshid Quli Khan, Alivardi Khan, and Siraj-ud-Daulah shaped Nawabi Bengal until the Battle of Plassey (1757).",
+  quickFacts: [
+    { label: "1204 AD", value: "Bakhtiyar Khilji captured Nadia from Lakshmanasena" },
+    { label: "1342 AD", value: "Shamsuddin Ilyas Shah founded unified 'Bangalah'" },
+    { label: "1493–1519", value: "Alauddin Husain Shah — 'Akbar of Bengal'" },
+    { label: "1576 AD", value: "Akbar annexed Bengal (Daud Khan Karrani defeated)" },
+    { label: "1717 AD", value: "Murshid Quli Khan shifted capital Dhaka → Murshidabad" },
+    { label: "23 June 1757", value: "Battle of Plassey; Siraj-ud-Daulah defeated by Clive" },
+  ],
+  timeline: [
+    { period: "1204 AD", title: "Ikhtiyaruddin Muhammad Bakhtiyar Khilji raided Nadia", detail: "Ikhtiyaruddin Muhammad Bakhtiyar Khilji raided Nadia; later failed Tibet expedition." },
+    { period: "1342 AD", title: "Shamsuddin Ilyas Shah united North, West & East Bengal", detail: "Shamsuddin Ilyas Shah united North, West & East Bengal; founded Ilyas Shahi dynasty." },
+    { period: "1373 AD", title: "Sikandar Shah built the massive Adina Mosque at Hazrat Pandu", detail: "Sikandar Shah built the massive Adina Mosque at Hazrat Pandua." },
+    { period: "1493–1519 AD", title: "Alauddin Husain Shah ('Nripati Tilak', 'Jagat Bhushan')", detail: "Alauddin Husain Shah ('Nripati Tilak', 'Jagat Bhushan'); patronised Bengali literature & Chaitanya." },
+    { period: "1576 AD", title: "Battle of Rajmahal: Akbar's forces defeated Daud Khan Karran", detail: "Battle of Rajmahal: Akbar's forces defeated Daud Khan Karrani, ending Bengal Sultanate." },
+    { period: "1576–1612 AD", title: "Baro-Bhuyans (Isa Khan, Musa Khan, Pratapaditya) resisted Mu", detail: "Baro-Bhuyans (Isa Khan, Musa Khan, Pratapaditya) resisted Mughals until Subadar Islam Khan." },
+    { period: "1717 AD", title: "Murshid Quli Khan became independent-minded Nawab", detail: "Murshid Quli Khan became independent-minded Nawab; capital moved to Murshidabad." },
+    { period: "1740–1756 AD", title: "Alivardi Khan ruled Bengal", detail: "Alivardi Khan ruled Bengal; repulsed Maratha Bargi raids; denied European fortifications." },
+    { period: "1757 AD", title: "Battle of Plassey (23 June): Mir Jafar's betrayal ended Sira", detail: "Battle of Plassey (23 June): Mir Jafar's betrayal ended Siraj-ud-Daulah's reign." },
+  ],
+  sections: [
+    {
+      id: "ilyas-shahi-and-ganesha",
+      heading: "1. Turkish Conquest, Ilyas Shahi Dynasty & Raja Ganesha",
+      summary:
+        "From Bakhtiyar Khilji (1204) to Shamsuddin Ilyas Shah's unification of Bangalah and the Adina Mosque at Pandua.",
+      paragraphs: ["Ikhtiyaruddin Muhammad Bakhtiyar Khilji conquered Bihar and raided Nadia (1204 AD) during the reign of Lakshmanasena, establishing Lakhnauti as his seat. Because Bengal's governors repeatedly rebelled against Delhi, Ziauddin Barani called Bengal 'Bulghakpur'. Under Muhammad bin Tughlaq's chaotic rule, Fakhruddin Mubarak Shah declared independence in Sonargaon (1338). In 1342, Shamsuddin Ilyas Shah united Lakhnauti, Satgaon, and Sonargaon, adopting the title 'Shah-i-Bangalah' and repulsing Firuz Shah Tughlaq's invasions."],
+      bullets: [
+        "Sikandar Shah (son of Ilyas Shah) built the monumental Adina Mosque (1373 AD) at Pandua.",
+        "Ghiyasuddin Azam Shah maintained diplomatic ties with China (Ming Emperor Yongle) and corresponded with Persian poet Hafiz.",
+        "Raja Ganesha (a Hindu zamindar of Dinajpur) briefly seized power; his son Jadu converted to Islam as Jalaluddin Muhammad Shah and built the Eklakhi Mausoleum at Pandua.",
+        "Ruknuddin Barbak Shah (restored Ilyas Shahi) patronised Krittibas Ojha (Bengali Ramayana) and Maladhar Basu ('Gunaraj Khan', Srikrishna Vijaya) and built Dakhil Darwaza at Gaur.",
+      ],
+      highlightBox: { title: "WBCS Exam Tip", content: "WBCS Prelims favourite: Shamsuddin Ilyas Shah was the first ruler to unify the three regions of Bengal under the name 'Bangalah'.", tone: "tip" },
+    },
+    {
+      id: "husain-shahi-renaissance",
+      heading: "2. Husain Shahi Dynasty (1493–1538): Golden Age of Medieval Bengal",
+      summary:
+        "Alauddin Husain Shah ('Akbar of Bengal'), Sri Chaitanya's Vaishnava Bhakti, and early Bengali literature.",
+      paragraphs: ["Alauddin Husain Shah overthrew Abyssinian (Habshi) rule in 1493 and founded the Husain Shahi dynasty. Celebrated for religious tolerance and administrative meritocracy, he appointed Hindus to top posts: Purandar Khan (Wazir), Rup Goswami (Dabir Khas), and Sanatan Goswami (Sakar Mallik). He was revered by contemporaries as 'Nripati Tilak' and 'Jagat Bhushan' and is often called the 'Akbar of Bengal'."],
+      bullets: [
+        "Sri Chaitanya Mahaprabhu (1486–1533) launched the Gaudiya Vaishnava Bhakti movement at Nabadwip during Husain Shah's reign.",
+        "Kavindra Parameswar and Srikara Nandi translated the Mahabharata into Bengali under Husain Shahi governors.",
+        "Vipradas Pipilai wrote Manasamangal and Vijay Gupta composed Padmapuran.",
+        "Nusrat Shah (son of Husain Shah) married Ibrahim Lodi's daughter, fought Babur at the Battle of Ghaghra (1529), and completed the Bara Sona Mosque (Baroduari) at Gaur.",
+      ],
+      highlightBox: { title: "WBCS Exam Tip", content: "Chaitanya Charitamrita was written by Krishnadasa Kaviraja; Chaitanya Bhagavata by Vrindavana Dasa.", tone: "tip" },
+    },
+    {
+      id: "baro-bhuyans-mughal-bengal",
+      heading: "3. Afghans, Baro-Bhuyans & Mughal Subah of Bengal",
+      summary:
+        "Sher Shah Suri's capture of Gaur, the Twelve Bhuiyans led by Isa Khan, and Mughal consolidation.",
+      paragraphs: ["Sher Khan (Sher Shah Suri) defeated Ghiyasuddin Mahmud Shah in 1538, ending the Husain Shahi dynasty. Later, the Karrani Afghans ruled Bengal until Akbar's army defeated Daud Khan Karrani at the Battle of Rajmahal (1576). However, Bengal's riverine landlords—the Baro-Bhuyans (Twelve Zamindars)—fought a fierce guerrilla war against Akbar."],
+      bullets: [
+        "Isa Khan ('Masnad-i-Ala') of Bhati (Sonargaon) defeated Mughal general Shahbaz Khan and even fought Raja Man Singh.",
+        "Other famous Baro-Bhuyans: Musa Khan (Isa Khan's son), Pratapaditya of Jessore, Kedar Rai of Bikrampur, and Chand Rai.",
+        "Under Jahangir, Subadar Islam Khan Chishti crushed Musa Khan (1611–12) and shifted the Mughal capital of Bengal from Rajmahal to Dhaka (Jahangirnagar).",
+        "Shaista Khan (Aurangzeb's maternal uncle) ended Portuguese/Magh piracy and annexed Chittagong in 1666 AD.",
+      ],
+      highlightBox: { title: "WBCS Exam Tip", content: "Remember: Islam Khan shifted Bengal's capital to Dhaka (Jahangirnagar); Murshid Quli Khan later shifted it to Murshidabad.", tone: "tip" },
+    },
+    {
+      id: "nawabs-of-bengal",
+      heading: "4. Independent Nawabs of Bengal (1717–1757)",
+      summary:
+        "Murshid Quli Khan's Mal Zamini system, Alivardi Khan's Bargi wars, and Siraj-ud-Daulah at Plassey.",
+      paragraphs: ["Taking advantage of post-Aurangzeb Mughal weakness, Murshid Quli Khan (appointed Diwan in 1700, Subadar in 1717) made Bengal virtually autonomous while still sending annual tribute to Delhi. He shifted the capital from Dhaka to Makhsusabad, renaming it Murshidabad, and introduced the 'Mal Zamini' revenue farming system alongside 'Taccavi' agricultural loans."],
+      bullets: [
+        "Shuja-ud-Din Muhammad Khan annexed Bihar to Bengal (1733); Sarfaraz Khan was defeated at Battle of Giria (1740) by Alivardi Khan.",
+        "Alivardi Khan (1740–1756) faced repeated Maratha 'Bargi' invasions under Raghuji Bhonsle, ceding Orissa and paying Chauth (1751). He compared Europeans to 'bees'—giving honey if left alone, stinging to death if disturbed.",
+        "Siraj-ud-Daulah (1756–57) captured Calcutta (June 1756, Black Hole tragedy alleged by Holwell), signed Treaty of Alinagar (Feb 1757), and lost the Battle of Plassey (23 June 1757) due to the conspiracy of Mir Jafar, Jagat Seth, Rai Durlabh, and Omichand.",
+      ],
+    },
+  ],
+  memoryTricks: [
+    { title: "Trick 1", trick: "Bengal Capitals Chronology: Nadia (Sena) → Lakhnauti/Gaur → Pandua → Rajmahal → Dhaka (Islam Khan) → Murshidabad (Murshid Quli) → Calcutta (British)." },
+    { title: "Trick 2", trick: "Husain Shah's Hindu Ministers: 'Rup & Sanatan' (Dabir Khas & Sakar Mallik) — later became key disciples of Sri Chaitanya." },
+    { title: "Trick 3", trick: "Plassey Betrayers: 'M-J-R-O' — Mir Jafar, Jagat Seth, Rai Durlabh, Omichand." },
+  ],
+  revisionChecklist: [
+    "Bakhtiyar Khilji raided Nadia in 1204 AD during Lakshmanasena's reign.",
+    "Shamsuddin Ilyas Shah (1342 AD) unified Bengal as 'Bangalah'; Sikandar Shah built Adina Mosque.",
+    "Alauddin Husain Shah is called 'Akbar of Bengal'; Rup & Sanatan Goswami served his court.",
+    "Isa Khan led the Baro-Bhuyans against Akbar; Islam Khan crushed Musa Khan and made Dhaka capital.",
+    "Murshid Quli Khan shifted capital to Murshidabad (1717); Siraj-ud-Daulah fell at Plassey (23 June 1757).",
+  ],
+  pyqs: [
+    {
+      id: "bsn-pyq-1",
+      question: "Who among the following was the first independent Muslim ruler to unite Bengal under the title 'Shah-i-Bangalah'?",
+      options: ["Bakhtiyar Khilji", "Shamsuddin Ilyas Shah", "Alauddin Husain Shah", "Murshid Quli Khan"],
+      correctIndex: 1,
+      examTag: "WBCS Prelims",
+      year: "2021",
+      sourceNote: "WBCS Previous Year",
+      difficulty: "Moderate",
+      explanation: "Shamsuddin Ilyas Shah united Lakhnauti, Satgaon, and Sonargaon in 1342 AD and adopted the title Shah-i-Bangalah.",
+    },
+    {
+      id: "bsn-pyq-2",
+      question: "Who built the famous Adina Mosque at Hazrat Pandua in Bengal?",
+      options: ["Ilyas Shah", "Sikandar Shah", "Alauddin Husain Shah", "Nusrat Shah"],
+      correctIndex: 1,
+      examTag: "WBCS Prelims",
+      year: "2019",
+      sourceNote: "WBCS Previous Year",
+      difficulty: "Moderate",
+      explanation: "Sikandar Shah, son of Ilyas Shah, constructed the Adina Mosque at Pandua in 1373 AD.",
+    },
+    {
+      id: "bsn-pyq-3",
+      question: "Which Bengal Sultan is widely known as the 'Akbar of Bengal' for his religious tolerance and patronage of Bengali literature?",
+      options: ["Ghiyasuddin Azam Shah", "Ruknuddin Barbak Shah", "Alauddin Husain Shah", "Sher Shah Suri"],
+      correctIndex: 2,
+      examTag: "WBCS Mains",
+      year: "2020",
+      sourceNote: "WBCS Previous Year",
+      difficulty: "Moderate",
+      explanation: "Alauddin Husain Shah (1493–1519) promoted Hindu-Muslim harmony, appointed Rup & Sanatan Goswami, and supported Bengali literature.",
+    },
+    {
+      id: "bsn-pyq-4",
+      question: "Who was the chief leader of the Baro-Bhuyans of Bengal who resisted Akbar's Mughal army?",
+      options: ["Pratapaditya", "Isa Khan", "Kedar Rai", "Sitaram Roy"],
+      correctIndex: 1,
+      examTag: "WBCS Prelims",
+      year: "2022",
+      sourceNote: "WBCS Previous Year",
+      difficulty: "Moderate",
+      explanation: "Isa Khan ('Masnad-i-Ala') of Sonargaon/Bhati led the confederacy of Baro-Bhuyans against Akbar's generals.",
+    },
+    {
+      id: "bsn-pyq-5",
+      question: "Which Mughal Subadar of Bengal annexed Chittagong in 1666 AD and ended Magh/Portuguese piracy?",
+      options: ["Islam Khan", "Mir Jumla", "Shaista Khan", "Murshid Quli Khan"],
+      correctIndex: 2,
+      examTag: "WBCS Mains",
+      year: "2018",
+      sourceNote: "WBCS Previous Year",
+      difficulty: "Moderate",
+      explanation: "Shaista Khan captured Chittagong in 1666 AD during Aurangzeb's reign and renamed it Islamabad.",
+    },
+    {
+      id: "bsn-pyq-6",
+      question: "Who shifted the capital of Bengal from Dhaka to Murshidabad?",
+      options: ["Alivardi Khan", "Murshid Quli Khan", "Siraj-ud-Daulah", "Mir Qasim"],
+      correctIndex: 1,
+      examTag: "WBCS Prelims",
+      year: "2020",
+      sourceNote: "WBCS Previous Year",
+      difficulty: "Moderate",
+      explanation: "Murshid Quli Khan shifted the Diwani and capital from Dhaka to Makhsusabad, renaming it Murshidabad (1704–1717).",
+    },
+  ],
+  faqs: [
+    {
+      question: "Why is Alauddin Husain Shah called the 'Akbar of Bengal'?",
+      answer:
+        "Like Akbar later did at the imperial level, Husain Shah pursued broad religious tolerance, appointed capable Hindus to high offices (Rup & Sanatan Goswami, Purandar Khan), and actively patronised vernacular Bengali literature and Sri Chaitanya's movement.",
+    },
+    {
+      question: "Who were the Baro-Bhuyans?",
+      answer:
+        "The Baro-Bhuyans were twelve powerful independent Hindu and Muslim zamindars of riverine Bengal (led by Isa Khan and later Musa Khan, along with Pratapaditya and Kedar Rai) who resisted Mughal expansion from 1576 to 1612 AD.",
+    },
+  ],
+};

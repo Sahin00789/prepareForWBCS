@@ -1,0 +1,153 @@
+import { Topic } from "@/types/content";
+
+export const mughalEmpireBaburAkbarTopic: Topic = {
+  slug: "mughal-empire-babur-akbar",
+  title: "Mughal Empire: Babur, Humayun, Sher Shah & Akbar (1526–1605)",
+  shortTitle: "Mughals: Babur to Akbar",
+  subtitle:
+    "Panipat (1526), Khanwa (1527), Sher Shah Suri's Rupiya & GT Road, Akbar's Mansabdari (Zat/Sawar), Todar Mal's Dahsala, and Sulh-i-Kul.",
+  status: "ready",
+  readTimeMinutes: 15,
+  weightage: "Very High",
+  chapterRef: "Satish Chandra — Ch. 13–15",
+  lastUpdated: "2026-12-29",
+  seoTitle: "Mughal Empire Babur to Akbar Notes & PYQs for WBCS | PrepareForWBCS",
+  seoDescription:
+    "WBCS notes on Babur, Humayun, Sher Shah Suri, and Akbar — Panipat, Khanwa, Mansabdari, Zabti/Dahsala, Ibadat Khana, Sulh-i-Kul & Navratnas.",
+  seoKeywords: [
+    "Mughal Empire Babur Akbar WBCS",
+    "Sher Shah Suri reforms",
+    "Akbar Mansabdari Dahsala",
+    "Battle of Haldighati 1576",
+  ],
+  overview:
+    "Zahiruddin Muhammad Babur founded the Mughal Empire in India in 1526 AD by defeating Ibrahim Lodi at the First Battle of Panipat using Ottoman artillery and Tulughma flanking tactics. After Humayun's defeat by Sher Shah Suri (1539–40), the Sur interlude laid lasting administrative foundations (silver Rupiya, Grand Trunk Road, Patta-Qabuliyat). Akbar (1556–1605) consolidated the empire from Kabul to Bengal through Rajput alliances, the Mansabdari system, Todar Mal's Dahsala revenue settlement, and the inclusive ideology of Sulh-i-Kul.",
+  quickFacts: [
+    { label: "21 Apr 1526", value: "1st Battle of Panipat — Babur defeated Ibrahim Lodi" },
+    { label: "1540–1545 AD", value: "Sher Shah Suri — Rupiya, GT Road, Dag & Chehra" },
+    { label: "1556 AD", value: "2nd Battle of Panipat — Bairam Khan defeated Hemu" },
+    { label: "Mansabdari", value: "Dual rank: Zat (status/pay) & Sawar (cavalry quota)" },
+    { label: "1576 AD", value: "Battle of Haldighati (Man Singh vs Maharana Pratap) & Bengal annexation" },
+    { label: "1580 AD", value: "Todar Mal's Dahsala / Zabti revenue system" },
+  ],
+  timeline: [
+    { period: "1526 AD", title: "1st Battle of Panipat", detail: "1st Battle of Panipat; Babur introduced field artillery (Ustad Ali & Mustafa)." },
+    { period: "1527–1529 AD", title: "Babur defeated Rana Sanga (Khanwa, 1527), Medini Rai (Chande", detail: "Babur defeated Rana Sanga (Khanwa, 1527), Medini Rai (Chanderi, 1528) & Afghans (Ghaghra, 1529)." },
+    { period: "1539–1540 AD", title: "Sher Shah defeated Humayun at Chausa (1539) and Kannauj/Bilg", detail: "Sher Shah defeated Humayun at Chausa (1539) and Kannauj/Bilgram (1540)." },
+    { period: "1555–1556 AD", title: "Humayun recaptured Delhi (1555)", detail: "Humayun recaptured Delhi (1555); Akbar crowned at Kalanaur (1556); 2nd Panipat." },
+    { period: "1563–1564 AD", title: "Akbar abolished Pilgrimage Tax (1563) and Jizya (1564)", detail: "Akbar abolished Pilgrimage Tax (1563) and Jizya (1564)." },
+    { period: "1575–1582 AD", title: "Ibadat Khana (1575), Mahzar (1579), Dahsala (1580), Din-i-Il", detail: "Ibadat Khana (1575), Mahzar (1579), Dahsala (1580), Din-i-Ilahi / Tauhid-i-Ilahi (1582)." },
+  ],
+  sections: [
+    {
+      id: "babur-and-humayun",
+      heading: "1. Babur & Humayun: Foundation & Struggle",
+      summary: "Panipat, Khanwa, Tuzuk-i-Baburi, and Humayun's exile and return.",
+      paragraphs: ["Descended from Timur (father) and Genghis Khan (mother), Babur was invited by Daulat Khan Lodi to overthrow Ibrahim Lodi. Babur's 'Rumi' (Ottoman) wagon-artillery defence and Tulughma flanking overwhelmed Lodi's army at Panipat (1526). He wrote his celebrated Chagatai Turkish autobiography, 'Tuzuk-i-Baburi' (Baburnama). Humayun lost the throne to Sher Shah Suri at Chausa and Kannauj, spent 15 years in exile (Safavid Iran), and returned in 1555 before dying from a fall in his Dinpanah library (1556)."],
+      bullets: [
+        "Babur's 4 Indian battles: Panipat (1526), Khanwa (1527 vs Rana Sanga), Chanderi (1528 vs Medini Rai), Ghaghra (1529 vs Mahmud Lodi & Bengal's Nusrat Shah).",
+        "Humayun-nama was written by his half-sister Gulbadan Begum.",
+      ],
+      highlightBox: { title: "WBCS Exam Tip", content: "Memory key for Babur's battles: '26 Panipat, 27 Khanwa, 28 Chanderi, 29 Ghaghra, 30 died'.", tone: "tip" },
+    },
+    {
+      id: "sher-shah-suri",
+      heading: "2. Sher Shah Suri (1540–1545): Forerunner of Akbar",
+      summary: "Rupiya, Grand Trunk Road, Patta-Qabuliyat, and Dag-Chehra military reforms.",
+      paragraphs: ["Farid Khan, titled 'Sher Khan' after killing a tiger, defeated Humayun and ruled for five transformative years before dying at the siege of Kalinjar (1545). His mausoleum stands at Sasaram (Bihar). Sher Shah's administrative blueprint was directly adopted by Akbar."],
+      bullets: [
+        "Currency: Standardized the silver 'Rupiya' (178 grains) and copper 'Dam'.",
+        "Roads & Sarais: Rebuilt the Grand Trunk Road (Sonargaon in Bengal to Attock/Peshawar) with 1,700 sarais.",
+        "Land Revenue: Measured land (bigha), issued 'Patta' (title deed) & 'Qabuliyat' (agreement), fixing state share at 1/3rd.",
+        "Military & Police: Revived Alauddin Khalji's 'Dag' (branding horses) and 'Chehra' (descriptive roll); local village headmen (muqaddams) held responsible for highway safety.",
+      ],
+      highlightBox: { title: "WBCS Exam Tip", content: "Sher Shah's tomb is in Sasaram (Bihar); he built Purana Qila and Qila-i-Kuhna Mosque in Delhi.", tone: "tip" },
+    },
+    {
+      id: "akbar-expansion-and-admin",
+      heading: "3. Akbar's Conquests, Mansabdari & Dahsala System",
+      summary: "2nd Panipat, Rajput alliances, Haldighati, Zat/Sawar ranks, and Todar Mal's Zabti.",
+      paragraphs: ["After ending Bairam Khan's regency (1560) and the 'Petticoat Government' (1560–62), Akbar combined military conquest with matrimonial and political alliances with Rajputs (Amber, Bikaner, Jaisalmer). Only Mewar under Rana Udai Singh and Maharana Pratap resisted, culminating in the Battle of Haldighati (1576)."],
+      bullets: [
+        "Conquests: Malwa (1561), Gujarat (1572 — built Buland Darwaza at Fatehpur Sikri), Bengal & Bihar (1576), Kashmir (1586), Khandesh & Ahmadnagar (Chand Bibi).",
+        "Mansabdari System (1573–74): Ranked nobles from 10 to 5,000+ (higher for princes) using dual ranks — 'Zat' (personal rank & salary) and 'Sawar' (number of cavalrymen maintained).",
+        "Dahsala / Zabti System (1580): Framed by Raja Todar Mal based on 10-year average produce and prices (1571–80); land classified into Polaj, Parauti, Chachar, Banjar.",
+      ],
+      highlightBox: { title: "WBCS Exam Tip", content: "In Mansabdari, 'Zat' = personal rank/pay; 'Sawar' = cavalry quota. Akbar borrowed the decimal Mansab concept from Mongols/Central Asia.", tone: "tip" },
+    },
+    {
+      id: "akbar-religious-policy-navratnas",
+      heading: "4. Sulh-i-Kul, Ibadat Khana & Akbar's Navratnas",
+      summary: "Abolition of Jizya, Mahzar (1579), Din-i-Ilahi (1582), and the Nine Jewels.",
+      paragraphs: ["Guided by the principle of 'Sulh-i-Kul' (universal peace), Akbar abolished the pilgrimage tax (1563) and Jizya (1564). In 1575 he built the Ibadat Khana at Fatehpur Sikri for debates among Muslims, Hindus, Jains, Parsis (Dastur Meherji Rana), and Jesuits (Aquaviva & Monserrate)."],
+      bullets: [
+        "Mahzar Nama (1579): Infallibility Decree authored by Shaikh Mubarak making Akbar final arbiter in disputed Islamic law.",
+        "Din-i-Ilahi / Tauhid-i-Ilahi (1582): Ethical order with ~18 followers; Birbal was the only Hindu to accept it.",
+        "Navratnas: Abul Fazl (Akbarnama & Ain-i-Akbari), Faizi (poet laureate), Tansen (Mian ki Malhar), Birbal, Raja Todar Mal, Raja Man Singh, Abdul Rahim Khan-i-Khanan, Fakir Aziao-Din, Mullah Do-Piyaza.",
+      ],
+    },
+  ],
+  memoryTricks: [
+    { title: "Trick 1", trick: "Akbar's Religious Milestones: '63 Pilgrimage, 64 Jizya, 75 Ibadat, 79 Mahzar, 82 Din-i-Ilahi'." },
+    { title: "Trick 2", trick: "Land Classes: 'P-P-C-B' — Polaj (every year), Parauti (1-2 yr fallow), Chachar (3-4 yr), Banjar (5+ yr)." },
+  ],
+  revisionChecklist: [
+    "Babur defeated Ibrahim Lodi at 1st Panipat (1526) & Rana Sanga at Khanwa (1527).",
+    "Sher Shah introduced silver Rupiya, Grand Trunk Road, Patta-Qabuliyat, and Dag-Chehra.",
+    "Akbar abolished Jizya in 1564 and introduced Mansabdari (Zat/Sawar) & Todar Mal's Dahsala (1580).",
+    "Birbal was the sole Hindu member of Din-i-Ilahi (1582).",
+  ],
+  pyqs: [
+    {
+      id: "mba-pyq-1",
+      question: "Who among the following introduced the 'Dahsala' (Zabti) system of land revenue under Akbar?",
+      options: ["Abul Fazl", "Raja Man Singh", "Raja Todar Mal", "Bairam Khan"],
+      correctIndex: 2,
+      examTag: "WBCS Prelims",
+      year: "2020",
+      sourceNote: "WBCS Previous Year",
+      difficulty: "Moderate",
+      explanation: "Raja Todar Mal formulated the Dahsala system in 1580 AD based on 10-year crop averages.",
+    },
+    {
+      id: "mba-pyq-2",
+      question: "In which year did Akbar abolish the Jizya tax on non-Muslims?",
+      options: ["1562 AD", "1563 AD", "1564 AD", "1575 AD"],
+      correctIndex: 2,
+      examTag: "WBCS Prelims",
+      year: "2019",
+      sourceNote: "WBCS Previous Year",
+      difficulty: "Moderate",
+      explanation: "Akbar abolished pilgrimage tax in 1563 and Jizya in 1564 AD.",
+    },
+    {
+      id: "mba-pyq-3",
+      question: "Who was the only Hindu noble to accept Akbar's 'Din-i-Ilahi'?",
+      options: ["Raja Todar Mal", "Raja Man Singh", "Birbal", "Bhagwan Das"],
+      correctIndex: 2,
+      examTag: "WBCS Prelims",
+      year: "2018",
+      sourceNote: "WBCS Previous Year",
+      difficulty: "Moderate",
+      explanation: "Birbal (Mahesh Das) was the only Hindu to join Din-i-Ilahi.",
+    },
+    {
+      id: "mba-pyq-4",
+      question: "Who introduced the silver coin called 'Rupiya' in 16th-century India?",
+      options: ["Babur", "Humayun", "Sher Shah Suri", "Akbar"],
+      correctIndex: 2,
+      examTag: "WBCS Mains",
+      year: "2021",
+      sourceNote: "WBCS Previous Year",
+      difficulty: "Moderate",
+      explanation: "Sher Shah Suri standardized the 178-grain silver Rupiya.",
+    },
+  ],
+  faqs: [
+    {
+      question: "What do 'Zat' and 'Sawar' mean in Akbar's Mansabdari system?",
+      answer:
+        "Zat indicated the personal rank, status, and salary of the noble (mansabdar), while Sawar indicated the exact number of cavalry troopers the noble was required to maintain.",
+    },
+  ],
+};

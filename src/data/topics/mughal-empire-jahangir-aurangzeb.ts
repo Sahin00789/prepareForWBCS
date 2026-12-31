@@ -1,0 +1,142 @@
+import { Topic } from "@/types/content";
+
+export const mughalEmpireJahangirAurangzebTopic: Topic = {
+  slug: "mughal-empire-jahangir-aurangzeb",
+  title: "Mughal Climax & Decline: Jahangir, Shah Jahan & Aurangzeb (1605–1707)",
+  shortTitle: "Jahangir to Aurangzeb",
+  subtitle:
+    "Nur Jahan, Mughal Painting, Taj Mahal & Pietra Dura, Dara Shikoh, Aurangzeb's Deccan Policy, Jagirdari Crisis & Sikh/Rajput/Maratha Revolts.",
+  status: "ready",
+  readTimeMinutes: 14,
+  weightage: "Very High",
+  chapterRef: "Satish Chandra — Ch. 16–18",
+  lastUpdated: "2026-12-29",
+  seoTitle: "Jahangir, Shah Jahan & Aurangzeb Notes & PYQs for WBCS | PrepareForWBCS",
+  seoDescription:
+    "WBCS notes on Jahangir (Thomas Roe, Painting), Shah Jahan (Taj Mahal, Dara Shikoh), Aurangzeb (Samugarh 1658, Jizya 1679, Deccan Ulcer) and Mughal Decline.",
+  seoKeywords: [
+    "Jahangir Shah Jahan Aurangzeb WBCS",
+    "Mughal Painting Architecture",
+    "Aurangzeb Deccan Policy",
+    "Jagirdari Crisis Mughal Decline",
+  ],
+  overview:
+    "The 17th century witnessed both the cultural zenith and the structural exhaustion of the Mughal Empire. Under Jahangir (1605–1627), Mughal miniature painting reached perfection while Nur Jahan shaped court politics and Sir Thomas Roe secured English trade rights (1615). Shah Jahan (1628–1658) presided over the golden age of Mughal architecture (Taj Mahal, Red Fort, Jama Masjid), followed by a bitter war of succession won by Aurangzeb at Samugarh (1658). Though Aurangzeb (1658–1707) pushed Mughal borders to their widest extent—from Kashmir to Jinji and Chittagong—his re-imposition of Jizya (1679), 26-year Deccan war, and the Jagirdari ('be-jagiri') crisis triggered rapid disintegration after 1707.",
+  quickFacts: [
+    { label: "1615 AD", value: "Sir Thomas Roe visited Jahangir's court (Ajmer)" },
+    { label: "Shah Jahan", value: "Golden Age of Architecture; Pietra Dura in Taj Mahal" },
+    { label: "1658 AD", value: "Battle of Samugarh — Aurangzeb defeated Dara Shikoh" },
+    { label: "1666 AD", value: "Shaista Khan annexed Chittagong (Bengal)" },
+    { label: "1679 AD", value: "Aurangzeb re-imposed Jizya; executed Guru Tegh Bahadur (1675)" },
+    { label: "1686–87 AD", value: "Aurangzeb annexed Bijapur (1686) & Golconda (1687)" },
+  ],
+  timeline: [
+    { period: "1606 AD", title: "Jahangir executed 5th Sikh Guru Arjan Dev for sheltering Pri", detail: "Jahangir executed 5th Sikh Guru Arjan Dev for sheltering Prince Khusrau." },
+    { period: "1611–1615 AD", title: "Jahangir married Mehrunnisa (Nur Jahan)", detail: "Jahangir married Mehrunnisa (Nur Jahan); Captain Hawkins (1608) & Thomas Roe (1615) arrived." },
+    { period: "1632–1653 AD", title: "Construction of Taj Mahal at Agra (architect: Ustad Ahmad La", detail: "Construction of Taj Mahal at Agra (architect: Ustad Ahmad Lahori)." },
+    { period: "1658–1659 AD", title: "War of Succession: Dharmat, Samugarh, Khajwah (vs Shuja), De", detail: "War of Succession: Dharmat, Samugarh, Khajwah (vs Shuja), Deorai." },
+    { period: "1666 AD", title: "Shaista Khan captured Chittagong from Arakanese/Portuguese p", detail: "Shaista Khan captured Chittagong from Arakanese/Portuguese pirates." },
+    { period: "1679 AD", title: "Re-imposition of Jizya", detail: "Re-imposition of Jizya; Rajput rebellion in Marwar (Durgadas Rathore)." },
+    { period: "1686–1707 AD", title: "Bijapur & Golconda annexed", detail: "Bijapur & Golconda annexed; Khalsa founded (1699); Aurangzeb died at Ahmadnagar (1707)." },
+  ],
+  sections: [
+    {
+      id: "jahangir-and-painting",
+      heading: "1. Jahangir (1605–1627): Nur Jahan, Diplomacy & Painting",
+      summary: "Zanjir-i-Adl, Nur Jahan Junta, Do-Aspa Sih-Aspa, and Mughal miniature painting.",
+      paragraphs: ["Prince Salim ascended as Jahangir ('World Seizer') and installed the Chain of Justice (Zanjir-i-Adl) at Agra Fort. He wrote 'Tuzuk-i-Jahangiri' in Persian. In 1611 he married Nur Jahan, who formed a powerful court junta with her father Itimad-ud-Daulah and brother Asaf Khan. Jahangir introduced the 'Do-Aspa Sih-Aspa' rank in Mansabdari without raising Zat."],
+      bullets: [
+        "European Visitors: William Hawkins (1608) and Sir Thomas Roe (1615–18, ambassador of James I) gained trade farman for Surat.",
+        "Golden Age of Mughal Painting: Ustad Mansur (birds/animals, 'Nadir-ul-Asr'), Abul Hasan ('Nadir-ul-Zaman'), and Bishandas; portrait realism and halo behind emperor.",
+        "Bengal & Assam: Islam Khan defeated Musa Khan (1612) and shifted Bengal's capital to Dhaka.",
+      ],
+      highlightBox: { title: "WBCS Exam Tip", content: "WBCS favourite: Ustad Mansur (nature/animals) and Abul Hasan (portraits) were Jahangir's top painters.", tone: "tip" },
+    },
+    {
+      id: "shah-jahan-architecture-dara",
+      heading: "2. Shah Jahan (1628–1658): Architecture & Dara Shikoh",
+      summary: "Taj Mahal, Shahjahanabad, Pietra Dura, and Dara Shikoh's Upanishad translations.",
+      paragraphs: ["Prince Khurram became Shah Jahan. His reign marked the architectural climax of Indo-Islamic white marble building with 'Pietra Dura' (inlay of semi-precious stones, first used widely in Itimad-ud-Daulah's tomb at Agra)."],
+      bullets: [
+        "Monuments: Taj Mahal (Ustad Ahmad Lahori), Moti Masjid (Agra), Red Fort & Jama Masjid (Delhi/Shahjahanabad), and the Peacock Throne (Takht-i-Taus).",
+        "Dara Shikoh: Eldest son & scholar; translated 52 Upanishads into Persian as 'Sirr-i-Akbar' and wrote 'Majma-ul-Bahrain' (Mingling of Two Oceans).",
+        "Foreign Travellers: Bernier (French physician), Tavernier (diamond merchant), Peter Mundy, and Niccolao Manucci.",
+      ],
+      highlightBox: { title: "WBCS Exam Tip", content: "Kandahar was permanently lost to Safavid Persia during Shah Jahan's reign (1649).", tone: "tip" },
+    },
+    {
+      id: "aurangzeb-deccan-and-decline",
+      heading: "3. Aurangzeb (1658–1707), Revolts & Jagirdari Crisis",
+      summary: "Samugarh, Jizya (1679), Bijapur-Golconda annexations, and structural causes of decline.",
+      paragraphs: ["Defeating Dara Shikoh at Dharmat & Samugarh (1658) and Shuja at Khajwah (hounded to Arakan), Aurangzeb took the title 'Alamgir' and ruled for 49 years. Known personally as 'Zinda Pir' (Living Saint) for austere simplicity, he compiled 'Fatwa-i-Alamgiri' (Hanafi law)."],
+      bullets: [
+        "Orthodox Measures: Abolished Kalima on coins, Nauroz, Jharoka Darshan, and court music; appointed Muhtasibs; re-imposed Jizya (1679).",
+        "Popular & Regional Revolts: Jats (Gokula & Churaman), Satnamis (1672), Sikhs (9th Guru Tegh Bahadur executed 1675; 10th Guru Gobind Singh founded Khalsa 1699), Rajputs (Durgadas Rathore), and Marathas.",
+        "Deccan Ulcer & Jagirdari Crisis: Annexed Bijapur (1686) and Golconda (1687), overstretching the empire. Too many mansabdars chased too few fertile 'paibaqi' jagirs ('be-jagiri'), sparking peasant exploitation and collapse after 1707.",
+      ],
+    },
+  ],
+  memoryTricks: [
+    { title: "Trick 1", trick: "Mughal Golden Ages: Akbar = Literature/Governance; Jahangir = Painting; Shah Jahan = Architecture." },
+    { title: "Trick 2", trick: "War of Succession (1658): 'D-S-K-D' — Dharmat → Samugarh → Khajwah → Deorai." },
+  ],
+  revisionChecklist: [
+    "Sir Thomas Roe visited Jahangir (1615); Ustad Mansur was Jahangir's top painter.",
+    "Shah Jahan built Taj Mahal, Red Fort, and Jama Masjid; Dara Shikoh wrote Majma-ul-Bahrain.",
+    "Aurangzeb defeated Dara at Samugarh (1658) and re-imposed Jizya in 1679.",
+    "Bijapur (1686) and Golconda (1687) were annexed by Aurangzeb; Chittagong (1666) by Shaista Khan.",
+  ],
+  pyqs: [
+    {
+      id: "mja-pyq-1",
+      question: "Which Mughal Emperor's reign is known as the 'Golden Age of Mughal Painting'?",
+      options: ["Akbar", "Jahangir", "Shah Jahan", "Aurangzeb"],
+      correctIndex: 1,
+      examTag: "WBCS Prelims",
+      year: "2019",
+      sourceNote: "WBCS Previous Year",
+      difficulty: "Moderate",
+      explanation: "Mughal miniature painting reached its zenith under Jahangir (Ustad Mansur, Abul Hasan).",
+    },
+    {
+      id: "mja-pyq-2",
+      question: "Who translated the Upanishads into Persian under the title 'Sirr-i-Akbar'?",
+      options: ["Abul Fazl", "Faizi", "Dara Shikoh", "Badauni"],
+      correctIndex: 2,
+      examTag: "WBCS Mains",
+      year: "2020",
+      sourceNote: "WBCS Previous Year",
+      difficulty: "Moderate",
+      explanation: "Shah Jahan's eldest son Dara Shikoh translated 52 Upanishads into Persian as Sirr-i-Akbar.",
+    },
+    {
+      id: "mja-pyq-3",
+      question: "In which year did Aurangzeb re-impose the Jizya tax on non-Muslims?",
+      options: ["1658 AD", "1669 AD", "1679 AD", "1686 AD"],
+      correctIndex: 2,
+      examTag: "WBCS Prelims",
+      year: "2021",
+      sourceNote: "WBCS Previous Year",
+      difficulty: "Moderate",
+      explanation: "Aurangzeb re-imposed Jizya in 1679 AD.",
+    },
+    {
+      id: "mja-pyq-4",
+      question: "Which English ambassador visited the court of Jahangir in 1615 AD?",
+      options: ["Captain William Hawkins", "Sir Thomas Roe", "Ralph Fitch", "Job Charnock"],
+      correctIndex: 1,
+      examTag: "WBCS Prelims",
+      year: "2018",
+      sourceNote: "WBCS Previous Year",
+      difficulty: "Moderate",
+      explanation: "Sir Thomas Roe arrived at Jahangir's court in 1615 as King James I's ambassador.",
+    },
+  ],
+  faqs: [
+    {
+      question: "What was the 'Jagirdari Crisis' under Aurangzeb?",
+      answer:
+        "During Aurangzeb's Deccan wars, the number of mansabdars rose sharply while available fertile jagir land (paibaqi) shrank. This 'be-jagiri' shortage caused severe factionalism and peasant over-taxation, weakening the empire.",
+    },
+  ],
+};
