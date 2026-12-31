@@ -144,13 +144,26 @@ export function InteractiveEditorialStage({
     });
   };
 
+  const getTargetZoom = (spot?: ImageHotspot) => {
+    if (!spot?.svgRegion) return 1.9;
+    if (spot.svgRegion.type === "rect") {
+      const ratio = 1600 / Math.max(spot.svgRegion.w, 320);
+      return Math.min(2.6, Math.max(1.65, Number((ratio * 0.72).toFixed(2))));
+    }
+    if (spot.svgRegion.type === "circle") {
+      const ratio = 900 / Math.max(spot.svgRegion.r * 2, 120);
+      return Math.min(2.6, Math.max(1.75, Number((ratio * 0.55).toFixed(2))));
+    }
+    return 1.9;
+  };
+
   useEffect(() => {
     if (!didMountRef.current) {
       didMountRef.current = true;
       return;
     }
     if (!autoFocusZoom || !active) return;
-    focusRegion(active.x, active.y, 1.9);
+    focusRegion(active.x, active.y, getTargetZoom(active));
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [safeIdx, autoFocusZoom]);
 
@@ -159,7 +172,7 @@ export function InteractiveEditorialStage({
     setIsPlaying(false);
     onSelectIndexRef.current?.(idx);
     if (autoFocusZoom && hotspots[idx]) {
-      focusRegion(hotspots[idx].x, hotspots[idx].y, 1.9);
+      focusRegion(hotspots[idx].x, hotspots[idx].y, getTargetZoom(hotspots[idx]));
     }
   };
 
@@ -168,6 +181,9 @@ export function InteractiveEditorialStage({
     const next = (safeIdx - 1 + hotspots.length) % hotspots.length;
     setActiveIdx(next);
     onSelectIndexRef.current?.(next);
+    if (autoFocusZoom && hotspots[next]) {
+      focusRegion(hotspots[next].x, hotspots[next].y, getTargetZoom(hotspots[next]));
+    }
   };
 
   const goNext = () => {
@@ -175,6 +191,9 @@ export function InteractiveEditorialStage({
     const next = (safeIdx + 1) % hotspots.length;
     setActiveIdx(next);
     onSelectIndexRef.current?.(next);
+    if (autoFocusZoom && hotspots[next]) {
+      focusRegion(hotspots[next].x, hotspots[next].y, getTargetZoom(hotspots[next]));
+    }
   };
 
   const zoomIn = () => {
@@ -501,18 +520,6 @@ export function InteractiveEditorialStage({
                     />
                   )}
 
-                  {isActive && spot.svgFlowPath && (
-                    <path
-                      key={`${spot.id}-${safeIdx}`}
-                      d={spot.svgFlowPath}
-                      pathLength={100}
-                      fill="none"
-                      stroke="#164253"
-                      strokeWidth={5.5}
-                      strokeLinecap="round"
-                      className="animate-sfj-river-draw"
-                    />
-                  )}
                 </g>
               );
             })}
